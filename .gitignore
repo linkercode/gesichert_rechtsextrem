@@ -1,0 +1,9 @@
+# Exhibit data contains names and political statements: never commit it by accident.
+data/
+out/
+*.pdf
+__pycache__/
+*.pyc
+
+# Local settings and secrets: never commit.
+.env*
